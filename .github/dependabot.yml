@@ -10,5 +10,7 @@ version: 2
 updates:
   - package-ecosystem: "gitsubmodule"
     directory: "/"
-#    schedule:
-#      interval: "weekly"
+    schedule:
+      interval: "daily"
+       # timeは、timezoneなどの指定がないときはUTC
+       time: "8:45"
