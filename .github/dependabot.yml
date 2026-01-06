@@ -12,5 +12,5 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
-       # timeは、timezoneなどの指定がないときはUTC
-       time: "8:45"
+       # timeは、timezoneなどの指定がないときはUTC。UTCなので、23:10で日本時間の8:10
+       time: "23:10"
