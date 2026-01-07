@@ -13,3 +13,6 @@
 [submodule "OpenSource/tinyxml2"]
 	path = OpenSource/tinyxml2
 	url = https://github.com/leethomason/tinyxml2
+[submodule "PublicRepo/mitZt2_test01"]
+	path = PublicRepo/mitZt2_test01
+	url = https://github.com/mitsuyasu-zt2/mitZt2_test01.git
