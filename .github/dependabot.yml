@@ -8,9 +8,11 @@
 # https://sadayoshi-tada.hatenablog.com/entry/2025/05/03/180759
 version: 2
 updates:
+  # Gitのsubmoduleに対する更新通知を設定する
   - package-ecosystem: "gitsubmodule"
+    # "/"は、リポジトリのルートフォルダー。リポジトリルートの.gitmodulesを参照する
     directory: "/"
     schedule:
       interval: "daily"
-       # timeは、timezoneなどの指定がないときはUTC。UTCなので、23:10で日本時間の8:10
-       time: "23:10"
+      # timeは、timezoneなどの指定がないときはUTC。UTCなので、23:10で日本時間の8:10
+      time: "23:10"
