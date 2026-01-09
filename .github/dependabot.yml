@@ -7,6 +7,13 @@
 # https://qiita.com/mziyut/items/4758b718f3c584bab560
 # https://sadayoshi-tada.hatenablog.com/entry/2025/05/03/180759
 version: 2
+registries:
+  # regDependabotMitは、本ファイル内での識別子。なので、任意。
+  regDependabotMit:
+    type: git
+    url: https://github.com/mitsuyasu-zt/dependabot_eval_mit_private.git
+    username: x-access-token
+    password: ${{secrets.DEPENDABOT_SECRET_MIT}}
 updates:
   # Gitのsubmoduleに対する更新通知を設定する
   - package-ecosystem: "gitsubmodule"
