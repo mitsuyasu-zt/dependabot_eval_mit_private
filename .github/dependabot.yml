@@ -3,9 +3,6 @@
 # Please see the documentation for all configuration options:
 # https://docs.github.com/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file
 
-# 参考
-# https://qiita.com/mziyut/items/4758b718f3c584bab560
-# https://sadayoshi-tada.hatenablog.com/entry/2025/05/03/180759
 version: 2
 registries:
   # regDependabotMitは、本ファイル内での識別子。なので、任意。
