@@ -4,22 +4,11 @@
 # https://docs.github.com/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file
 
 version: 2
-registries:
-  # regDependabotMitは、本ファイル内での識別子。なので、任意。
-  # 参考 https://docs.github.com/ja/code-security/how-tos/secure-your-supply-chain/manage-your-dependency-security/configuring-access-to-private-registries-for-dependabot
-  regDependabotMit:
-    type: git
-    url: https://github.com
-    # https://github.com/mitsuyasu-zt/dependabot_eval_mit_private.git
-    username: x-access-token
-    password: ${{secrets.DEPENDABOT_SECRET_MIT}}
 updates:
   # Gitのsubmoduleに対する更新通知を設定する
   - package-ecosystem: "gitsubmodule"
     # "/"は、リポジトリのルートフォルダー。リポジトリルートの.gitmodulesを参照する
     directory: "/"
-    registries: "*"
-    # regDependabotMit
     schedule:
       interval: "daily"
       # timeは、timezoneなどの指定がないときはUTC。UTCなので、23:10で日本時間の8:10
